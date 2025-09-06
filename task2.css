@@ -1,0 +1,41 @@
+body{
+    font-size: 25px;
+}
+header{
+    text-align: center;
+}
+#head{
+    background-color: rgb(229, 229, 40);
+}
+#headlast{
+    text-decoration-line: underline;
+    text-decoration-color: rgb(225, 82, 82);
+}
+hr{
+    color: rgb(158, 156, 156);
+}
+ul li{
+    margin-bottom: 10px;
+}
+#uni{
+    color: rgb(121, 198, 198);
+    text-decoration: line-through;
+}
+#bold{
+    font-weight: bold;
+}
+#link{
+    color: rgb(73, 151, 187);
+}
+#para{
+   letter-spacing: 1px;
+}
+footer{
+    text-align: center;
+    color: rgb(167, 165, 165);
+}
+#foot{
+    color: rgb(25, 122, 149);
+}
+
+
